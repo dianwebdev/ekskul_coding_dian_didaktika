@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>NGESELIN — Game Kesabaran</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div id="game">
+
+        <header class="game-header">
+
+            <div>
+                <span class="mini-label">GAME ABSURD</span>
+                <h1>NGESELIN 😤</h1>
+            </div>
+
+            <div class="stats">
+
+                <div class="stat-card">
+                    <span>LEVEL</span>
+                    <strong id="levelText">1 / 10</strong>
+                </div>
+
+                <div class="stat-card patience-card">
+                    <span>KESABARAN</span>
+                    <strong id="patienceText">100%</strong>
+                </div>
+
+            </div>
+
+        </header>
+
+
+        <div class="progress-container">
+            <div id="progressBar"></div>
+        </div>
+
+
+        <main id="gameArea">
+
+            <!-- LEVEL AKAN DIBUAT DARI JAVASCRIPT -->
+
+        </main>
+
+
+        <div id="messageBox">
+            Masa gitu aja nggak bisa? 😏
+        </div>
+
+    </div>
+
+
+    <!-- TOAST -->
+
+    <div id="toast"></div>
+
+
+    <!-- SOUND -->
+
+    <audio id="wrongSound" src="sounds/wrong.mp3"></audio>
+    <audio id="correctSound" src="sounds/correct.mp3"></audio>
+    <audio id="winSound" src="sounds/win.mp3"></audio>
+
+    <div id="wrongReaction">
+        <div class="reaction-content">
+            <div id="reactionEmoji">🤣</div>
+            <h2 id="reactionTitle">HAHAHAHA!</h2>
+            <p id="reactionText">Serius itu yang kamu klik?</p>
+        </div>
+    </div>
+    <script src="script.js"></script>
+
+</body>
+
+</html>
