@@ -160,5 +160,23 @@
     "url": "https://dianwebdev.github.io/game_ngeselin/",
     "type": "game",
     "project": "Game - Ngeselin"
+  },
+  {
+    "id": 19,
+    "name": "RIVSYURAIH RAYA",
+    "class": "Project",
+    "image": "data/game-tempat-aneh.png",
+    "url": "https://raya-sudo-sudo.github.io/Quiz/",
+    "type": "game",
+    "project": "Tempat Aneh - Cobain Aja"
+  },
+  {
+    "id": 20,
+    "name": "AUSTIN RAFIF KURNIYANTO",
+    "class": "Project",
+    "image": "data/game-bingung.png",
+    "url": "https://astidd.github.io/Bingung/",
+    "type": "game",
+    "project": "Bingugng - Cobain Aja"
   }
 ]
