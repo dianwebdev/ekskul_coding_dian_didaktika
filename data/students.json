@@ -223,5 +223,14 @@
     "url": "https://nigapronogodsukuna-svg.github.io/quiz-waras/",
     "type": "game",
     "project": "Game Seberapa Waras"
+  },
+  {
+    "id": 26,
+    "name": "Aushaf Khan Hamizan",
+    "class": "Project",
+    "image": "data/web-profil-ausaf.png",
+    "url": "https://nigapronogodsukuna-svg.github.io/protipolio/",
+    "type": "website",
+    "project": "Website Profil Ausaf"
   }
 ]
