@@ -243,12 +243,21 @@
     "project": "Website Yamaha Alaric"
   },
    {
-    "id": 27,
+    "id": 28,
     "name": "FAIREL ATHARIZZ KURNIAPRAJA",
     "class": "HTML dasar",
     "image": "data/web-yamaha-alaric.png",
     "url": "https://dianwebdev.github.io/fairel-web-yamaha/",
     "type": "website",
     "project": "Website Yamaha Fairel"
+  },
+   {
+    "id": 29,
+    "name": "MOHAMMAD FAIREL ATHARIZ",
+    "class": "JS",
+    "image": "data/game-fairel8A.png",
+    "url": "https://dianwebdev.github.io/tokyo-fight-fairel-8A/",
+    "type": "game",
+    "project": "Game Tokyo Fight"
   }
 ]
