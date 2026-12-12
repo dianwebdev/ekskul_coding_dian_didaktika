@@ -259,5 +259,14 @@
     "url": "https://dianwebdev.github.io/tokyo-fight-fairel-8A/",
     "type": "game",
     "project": "Game Tokyo Fight"
+  },
+   {
+    "id": 30,
+    "name": "Ekskul Project",
+    "class": "JS",
+    "image": "data/game-coin-runner.png",
+    "url": "https://dianwebdev.github.io/coin-runner/",
+    "type": "game",
+    "project": "Game Coin Runner"
   }
 ]
