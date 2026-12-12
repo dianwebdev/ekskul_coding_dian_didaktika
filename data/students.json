@@ -178,5 +178,50 @@
     "url": "https://astidd.github.io/Bingung/",
     "type": "game",
     "project": "Bingugng - Cobain Aja"
-  }
+  },
+  {
+    "id": 21,
+    "name": "Ekskul project",
+    "class": "Project",
+    "image": "data/game-battle-stickman.png",
+    "url": "https://dianwebdev.github.io/game-stickman/",
+    "type": "game",
+    "project": "Battle Stickman - Cobain"
+  },
+  {
+    "id": 22,
+    "name": "Ekskul project",
+    "class": "Project",
+    "image": "data/web-byd.png",
+    "url": "https://dianwebdev.github.io/web-byd/",
+    "type": "website",
+    "project": "Website BYD"
+  },
+  {
+    "id": 23,
+    "name": "RAZI VIDITRA MONROVIA",
+    "class": "Project",
+    "image": "data/web-byd.png",
+    "url": "https://greenpigeon72.github.io/quiz/",
+    "type": "game",
+    "project": "Game Tata Surya"
+  },
+  {
+    "id": 24,
+    "name": "Hariz dananto prayata huda",
+    "class": "Project",
+    "image": "data/web-haris.png",
+    "url": "https://ailayisghnov-lab.github.io/website/",
+    "type": "website",
+    "project": "Profil Siswa"
+  },
+  {
+    "id": 25,
+    "name": "Aushaf Khan Hamizan",
+    "class": "Project",
+    "image": "data/web-waras.png",
+    "url": "https://nigapronogodsukuna-svg.github.io/quiz-waras/",
+    "type": "game",
+    "project": "Game Seberapa Waras"
+  },
 ]
