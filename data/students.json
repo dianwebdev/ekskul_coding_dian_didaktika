@@ -268,5 +268,14 @@
     "url": "https://dianwebdev.github.io/coin-runner/",
     "type": "game",
     "project": "Game Coin Runner"
+  },
+   {
+    "id": 30,
+    "name": "Ekskul Project",
+    "class": "JS",
+    "image": "data/game-jungle-strike.png",
+    "url": "https://dianwebdev.github.io/-JUNGLE-STRIKE/",
+    "type": "game",
+    "project": "Game Jungle Strike"
   }
 ]
