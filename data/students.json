@@ -241,5 +241,14 @@
     "url": "https://hohoool123.github.io/Yamaha-2/",
     "type": "website",
     "project": "Website Yamaha Alaric"
+  },
+   {
+    "id": 27,
+    "name": "FAIREL ATHARIZZ KURNIAPRAJA",
+    "class": "HTML dasar",
+    "image": "data/web-yamaha-alaric.png",
+    "url": "https://dianwebdev.github.io/fairel-web-yamaha/",
+    "type": "website",
+    "project": "Website Yamaha Fairel"
   }
 ]
