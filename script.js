@@ -31,27 +31,73 @@ let currentProjectUrl = null;
    LOAD JSON
 ======================================== */
 
+
 async function loadStudents() {
     try {
-        const response = await fetch('data/students.json');
+        const response = await fetch('./data/students.json', {
+            cache: 'no-cache'
+        });
 
+        // Periksa apakah file ditemukan
         if (!response.ok) {
-            throw new Error(`HTTP Error: ${response.status}`);
+            throw new Error(
+                `File JSON tidak ditemukan. HTTP ${response.status}`
+            );
         }
 
-        students = await response.json();
+        // Ambil isi JSON
+        const text = await response.text();
 
-        // Urutkan ID dari terbesar ke terkecil (DESC)
+        let data;
+
+        try {
+            data = JSON.parse(text);
+        } catch (error) {
+            throw new Error(
+                'Format JSON tidak valid. Periksa tanda koma, kurung, dan tanda kutip.'
+            );
+        }
+
+        // Pastikan data berbentuk array
+        if (!Array.isArray(data)) {
+            throw new Error(
+                'Data students.json harus berbentuk array.'
+            );
+        }
+
+        // Pastikan setiap data memiliki properti penting
+        const invalidData = data.find(student =>
+            !student.name ||
+            !student.class ||
+            !student.image ||
+            !student.url ||
+            !student.type
+        );
+
+        if (invalidData) {
+            throw new Error(
+                `Data siswa ID ${invalidData.id} memiliki properti yang belum lengkap.`
+            );
+        }
+
+        students = data;
+
+        // Urutkan ID terbesar ke terkecil
         students.sort((a, b) => b.id - a.id);
 
+        // Tampilkan data
         renderClassFilter(students);
         renderStudents(students);
 
+        console.log('Data siswa berhasil dimuat:', students);
+        console.log('Total karya:', students.length);
+
     } catch (error) {
         console.error('Gagal memuat data siswa:', error);
-        renderError();
+        renderError(error.message);
     }
 }
+
 
 
 /* ========================================
